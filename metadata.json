@@ -1,0 +1,6 @@
+{
+  "name": "MediQuick AI",
+  "description": "AI-powered healthcare recommendation platform for disease prediction, specialist mapping, hospital locator, and health guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
